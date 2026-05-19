@@ -44,6 +44,17 @@ Ak chcete bežiacu aplikáciu zastaviť, jednoducho stlačte v termináli skratk
 docker-compose down
 ```
 
+## Riešenie problémov (používatelia Linuxu)
+
+Ak spúšťate túto aplikáciu v systéme Linux a narazíte na chybu s prístupovými právami podobnú tejto:
+`permission denied while trying to connect to the Docker daemon socket`
+
+Ide o lokálny problém s oprávneniami vo vašom prostredí voči službe Docker (Docker daemon). Problém vyriešite spustením Docker príkazov s privilégiami superpoužívateľa (sudo):
+
+```bash
+sudo docker-compose up --build
+```
+
 ## Štruktúra repozitára
 
 - `/frontend` - obsahuje frontendovú časť aplikácie implementovanú v Next.js App Routeri, vrátane používateľského rozhrania a klientských komponentov.
