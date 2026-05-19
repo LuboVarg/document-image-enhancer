@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.git/
+.env*.local
+.env
+
+# Docker config files
+Dockerfile
+.dockerignore
+docker-compose.yml
+
+# Documentation
+README.md
+AGENTS.md
